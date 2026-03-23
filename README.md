@@ -9,3 +9,15 @@ Daily Linux user who enjoys experimenting with systems and building Python scrip
 Actively developing practical skills through **CTF challenges**, **TryHackMe**, and **Hack The Box**.
 
 🎯 Goal: Build a career in **cybersecurity** and create Python tools for security automation and analysis.
+
+📫 Contact:
+
+I am open to internship and junior-level opportunities.
+
+Feel free to reach out or review my work.
+
+* 📧 Email: dawid.jan.kaminski@gmail.com
+
+---
+
+Thank you for your time and consideration.
