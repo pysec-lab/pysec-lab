@@ -6,17 +6,15 @@ IT Technician & Programming Technician with hands-on experience from two IT admi
 
 Daily Linux user who enjoys experimenting with systems and building Python scripts for automation and security-related tasks.
 
-Actively developing practical skills through **CTF challenges**, **TryHackMe**, and **Hack The Box**.
+Actively developing practical skills through CTF challenges, TryHackMe, and Hack The Box.
+My goal is to build a career in cybersecurity and create Python tools for security automation and analysis.
 
-🎯 Goal: Build a career in **cybersecurity** and create Python tools for security automation and analysis.
-
-📫 Contact:
+Contact:
 
 I am open to internship and junior-level opportunities.
 
 Feel free to reach out or review my work.
-
-* 📧 Email: dawid.jan.kaminski@gmail.com
+Email: dawid.jan.kaminski@gmail.com
 
 ---
 
